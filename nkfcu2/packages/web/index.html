@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" href="/logo-mark-transparent.png" />
+		<meta property="og:image" content="/og-image.png" />
+		<meta name="theme-color" content="#0a2540" />
+		<meta name="description" content="Northern Kentucky Federal Credit Union — secure digital banking built on trust. NCUA insured." />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+		<title>Northern Kentucky Federal Credit Union</title>
+		<script>
+			(function () {
+				try {
+					var t = localStorage.getItem("nkfcu-theme");
+					var dark = t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches);
+					if (dark) document.documentElement.classList.add("dark");
+				} catch (e) {}
+			})();
+		</script>
+	</head>
+	<body>
+		<div id="root"></div>
+		<script type="module" src="/src/web/main.tsx"></script>
+	</body>
+</html>
